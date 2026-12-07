@@ -1,0 +1,100 @@
+/* restaurantes.css - Gestão de Restaurantes (restaurantes.html) */
+body {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  color: #333333;
+}
+
+h1 {
+  color: #1a365d;
+  text-align: center;
+}
+
+h2 {
+  color: #2b6cb0;
+  margin-top: 20px;
+}
+
+h3 {
+  color: #2c5282;
+  margin-top: 0;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333333;
+}
+
+nav {
+  background-color: #f4f6f8;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #d0d7de;
+}
+
+nav p {
+  margin: 0;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #d0d7de;
+  margin: 20px 0;
+}
+
+img {
+  border-radius: 8px;
+  max-width: 100%;
+  height: auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+small {
+  color: #666666;
+  font-style: italic;
+}
+
+a {
+  color: #0969da;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Formulário */
+.formulario {
+  background-color: #f8fafc;
+  border: 1px solid #d0d7de;
+  border-left: 4px solid #2b6cb0;
+  border-radius: 8px;
+  padding: 16px 20px;
+}
+.formulario input[type="text"], .formulario input[type="url"], .formulario textarea, .formulario select {
+  width: 100%; box-sizing: border-box; padding: 8px 10px; margin-top: 4px;
+  border: 1px solid #d0d7de; border-radius: 6px; font-family: inherit; font-size: 15px;
+}
+.formulario input:focus, .formulario textarea:focus, .formulario select:focus {
+  outline: 2px solid #2b6cb0; border-color: #2b6cb0;
+}
+button {
+  background-color: #2b6cb0; color: #ffffff; border: 0; border-radius: 6px;
+  padding: 8px 14px; font-size: 14px; cursor: pointer; transition: background-color 0.2s;
+}
+button:hover { background-color: #1a365d; }
+button.apagar { background-color: #c53030; }
+button.apagar:hover { background-color: #9b2c2c; }
+
+/* Tabela */
+.tabela-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; border: 1px solid #d0d7de; }
+th, td { border: 1px solid #d0d7de; padding: 10px 12px; text-align: left; vertical-align: top; }
+thead th { background-color: #2b6cb0; color: #ffffff; }
+tbody tr:nth-child(even) { background-color: #f4f6f8; }
+tbody tr:hover { background-color: #e6effa; }
+.acoes { white-space: nowrap; }
+.rodape-links { text-align: center; }

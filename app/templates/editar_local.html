@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editar Local - Guia de Lisboa</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='editar_local.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>Editar Local</h1>
+  <hr>
+  <form method="POST" class="formulario">
+    <p>Nome: <input type="text" name="nome" value="{{ local.nome }}" required></p>
+    <p>Descrição: <textarea name="descricao" rows="3" required>{{ local.descricao }}</textarea></p>
+    <p>URL da Imagem: <input type="url" name="imagem" value="{{ local.imagem }}" required></p>
+    <p>Link do Artigo: <input type="url" name="link" value="{{ local.link }}" required></p>
+    <button type="submit">Guardar Alterações</button>
+    <a href="{{ url_for('gerir_locais') }}">Cancelar</a>
+  </form>
+</body>
+</html>

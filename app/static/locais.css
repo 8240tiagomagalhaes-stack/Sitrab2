@@ -1,0 +1,87 @@
+/* locais.css - Página Locais a Visitar (locais.html) */
+body {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  color: #333333;
+}
+
+h1 {
+  color: #1a365d;
+  text-align: center;
+}
+
+h2 {
+  color: #2b6cb0;
+  margin-top: 20px;
+}
+
+h3 {
+  color: #2c5282;
+  margin-top: 0;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333333;
+}
+
+nav {
+  background-color: #f4f6f8;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #d0d7de;
+}
+
+nav p {
+  margin: 0;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #d0d7de;
+  margin: 20px 0;
+}
+
+img {
+  border-radius: 8px;
+  max-width: 100%;
+  height: auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+small {
+  color: #666666;
+  font-style: italic;
+}
+
+a {
+  color: #0969da;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Cartões dos locais */
+.local {
+  background-color: #f8fafc;
+  border: 1px solid #d0d7de;
+  border-left: 4px solid #2b6cb0;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 24px;
+}
+
+.local img {
+  display: block;
+  margin: 10px 0;
+  transition: transform 0.2s;
+}
+
+.local img:hover {
+  transform: scale(1.02);
+}
